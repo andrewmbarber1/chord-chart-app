@@ -1,0 +1,28 @@
+{
+ "onnx/encoder_model_quantized.onnx": {
+  "size": 23159173,
+  "parts": [
+   "onnx/encoder_model_quantized.onnx.0.bin",
+   "onnx/encoder_model_quantized.onnx.1.bin",
+   "onnx/encoder_model_quantized.onnx.2.bin"
+  ]
+ },
+ "onnx/decoder_model_merged_quantized.onnx": {
+  "size": 53712196,
+  "parts": [
+   "onnx/decoder_model_merged_quantized.onnx.0.bin",
+   "onnx/decoder_model_merged_quantized.onnx.1.bin",
+   "onnx/decoder_model_merged_quantized.onnx.2.bin",
+   "onnx/decoder_model_merged_quantized.onnx.3.bin",
+   "onnx/decoder_model_merged_quantized.onnx.4.bin",
+   "onnx/decoder_model_merged_quantized.onnx.5.bin"
+  ]
+ },
+ "ort/ort-wasm-simd-threaded.wasm": {
+  "size": 14264838,
+  "parts": [
+   "ort/ort-wasm-simd-threaded.wasm.0.bin",
+   "ort/ort-wasm-simd-threaded.wasm.1.bin"
+  ]
+ }
+}
